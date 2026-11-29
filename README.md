@@ -100,8 +100,8 @@
     <img src="https://img.shields.io/badge/GeeksforGeeks-PREMxd-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks Profile"/>
   </a>
   <a href="https://www.codechef.com/users/fever_harp_36">
-  <img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=flat&logo=codechef&logoColor=white" alt="CodeChef"/>
-</a>
+    <img src="https://img.shields.io/badge/CodeChef-fever__harp__36-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef Profile"/>
+  </a>
 </p>
 
 ---
